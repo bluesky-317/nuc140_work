@@ -1,0 +1,4 @@
+* text=auto
+*.c      text eol=crlf
+*.h      text eol=crlf
+*.uvproj text eol=lf
