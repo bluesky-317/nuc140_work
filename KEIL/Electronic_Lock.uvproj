@@ -7,7 +7,7 @@
 
   <Targets>
     <Target>
-      <TargetName>LOCK</TargetName>
+      <TargetName>LCD</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <pCCUsed>5060528::V5.06 update 5 (build 528)::ARMCC</pCCUsed>
@@ -47,7 +47,7 @@
             <InvalidFlash>1</InvalidFlash>
           </TargetStatus>
           <OutputDirectory>.\obj\</OutputDirectory>
-          <OutputName>Electronic_Lock</OutputName>
+          <OutputName>LCD_Keypad</OutputName>
           <CreateExecutable>1</CreateExecutable>
           <CreateLib>0</CreateLib>
           <CreateHexFile>0</CreateHexFile>
@@ -375,7 +375,7 @@
               <MiscControls></MiscControls>
               <Define></Define>
               <Undefine></Undefine>
-              <IncludePath>..\..\..\..\Library\CMSIS\Include;..\..\..\..\Library\StdDriver\inc;..\..\..\..\Library\Device\Nuvoton\NUC100Series\Include;..\..\..\..\Library\Nu-LB-NUC140\Include;..\;..\Drivers\inc</IncludePath>
+              <IncludePath>..\..\..\..\Library\CMSIS\Include;..\..\..\..\Library\StdDriver\inc;..\..\..\..\Library\Device\Nuvoton\NUC100Series\Include;..\..\..\..\Library\Nu-LB-NUC140\Include;..\;..\device\inc</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -454,11 +454,6 @@
               <FileType>1</FileType>
               <FilePath>..\..\..\..\Library\StdDriver\src\gpio.c</FilePath>
             </File>
-            <File>
-              <FileName>sys.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\..\..\..\Library\StdDriver\src\sys.c</FilePath>
-            </File>
           </Files>
         </Group>
         <Group>
@@ -474,20 +469,25 @@
               <FileType>1</FileType>
               <FilePath>..\..\..\..\Library\Nu-LB-NUC140\Source\SYS_init.c</FilePath>
             </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Device</GroupName>
+          <Files>
             <File>
-              <FileName>my_lcd.c</FileName>
+              <FileName>dev_lcd.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\Drivers\src\my_lcd.c</FilePath>
+              <FilePath>..\device\src\dev_lcd.c</FilePath>
             </File>
             <File>
-              <FileName>my_seg7.c</FileName>
+              <FileName>dev_keypad.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\Drivers\src\my_seg7.c</FilePath>
+              <FilePath>..\device\src\dev_keypad.c</FilePath>
             </File>
             <File>
-              <FileName>my_keypad.c</FileName>
+              <FileName>dev_seg7.c</FileName>
               <FileType>1</FileType>
-              <FilePath>..\Drivers\src\my_keypad.c</FilePath>
+              <FilePath>..\device\src\dev_seg7.c</FilePath>
             </File>
           </Files>
         </Group>
